@@ -20,6 +20,10 @@ The on-unit test tools these notes use (`hx_ctl.py`, `hx_smoke.py`, `hx_reamp.py
 | [KIT_EP_DMA.md](KIT_EP_DMA.md) | external-port DMA on the ADSP-21469, from ADI's manual |
 | [SHARC_VISA.md](SHARC_VISA.md) | Entry 2's VISA code (16/32/48-bit): where it loads, instruction lengths and forms, the compiled C calling convention; the disassembler `tools/sharc/visa_dis.py` |
 
+## Stock effects, optimised bit for bit
+
+[dsp_opt/](dsp_opt/README.md) covers lowering the DSP load of the stock effects with no output bit changed: 731 menu models measured before and after, the chip rules behind it, and how each rewrite was proven. It is an option for developers, applied with [tools/dsp_opt](../../tools/dsp_opt/README.md), and is not part of the release build or the web UI.
+
 ## Original Helix Floor hardware
 
 [Saved A2 Lite presets on Floor 3.80](HELIX_FLOOR_RECALL.md) covers the tested port, cold-restart USB comparison, serial listening test and open control freeze.
